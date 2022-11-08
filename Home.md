@@ -9,13 +9,13 @@
 
 ## :two: 7ZO - Posting Commnity
 
-7ZO 의 Posting Community 는 각종 뉴스를 포스팅 하여 토큰을 지급받고 NFT를 발행, 수집및 거래를 할 수 있는 커뮤니티 입니다.
+**7ZO 의 Posting Community 는 각종 뉴스를 포스팅 하여 토큰을 지급받고 NFT를 발행, 수집및 거래를 할 수 있는 커뮤니티 입니다.**
 
-Posting Community of 7ZO is a community where you can post various news, receive tokens, issue, collect, and trade NFTs.
+_Posting Community of 7ZO is a community where you can post various news, receive tokens, issue, collect, and trade NFTs._
 
-커뮤니티의 참여자들이 뉴스를 포스팅하여 필터링 되지 않은 뉴스를 이용할 수 있기 위하여 만들어졌습니다. 
+**커뮤니티의 참여자들이 뉴스를 포스팅하여 필터링 되지 않은 뉴스를 이용할 수 있기 위하여 만들어졌습니다. **
 
-It was created to allow participants in the community to post news and access unfiltered news.
+_It was created to allow participants in the community to post news and access unfiltered news._
 
 ## :three: Position
 
