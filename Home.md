@@ -1,13 +1,13 @@
-```****```# :computer: BEB-06-SECOND-7ZO
+# :computer: **BEB-06-SECOND-7ZO**
 
 ![스크린샷 2022-11-08 16-06-36](https://user-images.githubusercontent.com/108708252/200500500-15b074b5-b011-4e5b-9b35-c0193f051f0a.png)
 
-## :one:  Project : 7ZO
+## :one:  **Project : 7ZO**
 * 팀명 : 7ZO
 * 팀원 : 조은석, 김현우, 허연재, 안요한
 * Date : 2022/10/27 ~ 2022/11/08
 
-## :two: 7ZO - Posting Commnity
+## :two: **7ZO - Posting Commnity**
 
 **7ZO 의 Posting Community 는 각종 뉴스를 포스팅 하여 토큰을 지급받고 NFT를 발행, 수집및 거래를 할 수 있는 커뮤니티 입니다.**
 
@@ -17,15 +17,15 @@ _Posting Community of 7ZO is a community where you can post various news, receiv
 
 _It was created to allow participants in the community to post news and access unfiltered news._
 
-## :three: Position
+## :three: **담당, Position**
 
 * 조은석 - FE, SC
 * 김현우 - BE, SC
 * 허연재 - BE, SC
 * 안요한 - FE, SC
 
-## :four: Project Introduce
-### :keyboard: Tech Stack & Library
+## :four: **프로젝트 소개, Project Introduce**
+### :keyboard: **Tech Stack & Library**
 FE - React, Redux(redux-toolkit, redux-persist) 
         Ant-Design Library, NFT.storage
 
