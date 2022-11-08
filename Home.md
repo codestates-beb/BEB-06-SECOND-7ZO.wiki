@@ -73,3 +73,15 @@ _If the community side is operating normally, you can see the main page of 7ZO o
 ## :five: 실행화면, Execution screen
 ### :mag: Home
 
+
+### :mag: Home
+
+
+### :mag: Home
+
+
+### :mag: Mypage
+
+![mypage](https://user-images.githubusercontent.com/108708252/200514071-81790da9-ce20-4d9b-b733-954b7f2c6125.gif)
+
+### :mag: C
