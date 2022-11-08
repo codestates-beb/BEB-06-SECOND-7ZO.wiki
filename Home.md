@@ -44,10 +44,10 @@ SC - Solidiy, Web3.js, Truffle, OpenZepplin
 ![스크린샷 2022-11-08 17-08-57](https://user-images.githubusercontent.com/108708252/200509549-a5c1e950-d566-43f8-b597-a52b26db2df5.png)
 
 ### :keyboard: 실행
-프로그램을 실행하려면 npm install 명령을 사용하여 작업에 필요한 패키지를 자동으로 설치합니다. 패키지에 대한 정보는 패키지에서 찾을 수 있습니다.
-json 파일 .env.example 파일을 따라 서버 배포를 위한 액세스 키를 작성하고 .env로 저장합니다.
+**프로그램을 실행하려면 npm install 명령을 사용하여 작업에 필요한 패키지를 자동으로 설치합니다. 패키지에 대한 정보는 패키지에서 찾을 수 있습니다.**
+**json 파일 .env.example 파일을 따라 서버 배포를 위한 액세스 키를 작성하고 .env로 저장합니다.**
 
-To run the program, use the npm install command to automatically install the packages required for the operation. Information about packages can be found in package.json file. Write access keys for server deployment along the .env.example file and save it as .env
+_To run the program, use the npm install command to automatically install the packages required for the operation. Information about packages can be found in package.json file. Write access keys for server deployment along the .env.example file and save it as .env_
 
 <pre><code>
 cd server
