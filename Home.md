@@ -23,7 +23,7 @@ It was created to allow participants in the community to post news and access un
 * 안요한 - FE, SC
 
 ## :four: Project Introduce
- ### :tools: Tech Stack & Library
+ ### :keyboard: Tech Stack & Library
 FE - React, Redux(redux-toolkit, redux-persist) 
         Ant-Design Library, NFT.storage
 
@@ -33,7 +33,7 @@ BE - MySql (squelize),
 
 SC - Solidiy, Web3.js, Truffle, OpenZepplin
 
- ### 
+ ### :keyboard: 
 
 
 
