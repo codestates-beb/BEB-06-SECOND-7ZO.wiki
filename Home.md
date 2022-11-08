@@ -84,4 +84,10 @@ _If the community side is operating normally, you can see the main page of 7ZO o
 
 ![mypage](https://user-images.githubusercontent.com/108708252/200514071-81790da9-ce20-4d9b-b733-954b7f2c6125.gif)
 
-### :mag: C
+### :mag: Mint
+
+![mint](https://user-images.githubusercontent.com/108708252/200514189-beadfd6e-0c13-4d24-a2cb-4918688336ed.gif)
+
+### :mag: Transfer
+
+![2022-10-20_18-31-25](https://user-images.githubusercontent.com/108708252/200514284-de9b4d56-b763-4d85-89c9-dd7ff0df5d53.png)
