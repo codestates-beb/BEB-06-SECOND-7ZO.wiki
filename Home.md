@@ -47,9 +47,8 @@ json 파일 .env.example 파일을 따라 서버 배포를 위한 액세스 키�
 
 To run the program, use the npm install command to automatically install the packages required for the operation. Information about packages can be found in package.json file. Write access keys for server deployment along the .env.example file and save it as .env
 
-`cd server`
-`npm install  # install packages for server`
-`vi .env      # follow the form of .env.example`
-`npm run start   # start server operation`
-
+cd server
+npm install  # install packages for server
+vi .env      # follow the form of .env.example
+npm run start   # start server operation
 
