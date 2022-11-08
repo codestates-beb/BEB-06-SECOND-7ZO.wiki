@@ -43,7 +43,7 @@ SC - Solidiy, Web3.js, Truffle, OpenZepplin
 [Back-end]
 ![스크린샷 2022-11-08 17-08-57](https://user-images.githubusercontent.com/108708252/200509549-a5c1e950-d566-43f8-b597-a52b26db2df5.png)
 
-### :keyboard: 실행
+### :keyboard: 실행 Installation
 **프로그램을 실행하려면 npm install 명령을 사용하여 작업에 필요한 패키지를 자동으로 설치합니다. 패키지에 대한 정보는 패키지에서 찾을 수 있습니다.**
 **json 파일 .env.example 파일을 따라 서버 배포를 위한 액세스 키를 작성하고 .env로 저장합니다.**
 
@@ -56,9 +56,9 @@ vi .env      # follow the form of .env.example
 npm run start   # start server operation
 </code></pre>
 
-서버가 정상적으로 작동하는 경우 터미널 창에서 서버가 MySql에 연결되었다는 메시지를 볼 수 있습니다.
+**서버가 정상적으로 작동하는 경우 터미널 창에서 서버가 MySql에 연결되었다는 메시지를 볼 수 있습니다.**
 
-If the server is operating normally, you can see the message that the server are connected to MySql in the terminal window.
+_If the server is operating normally, you can see the message that the server are connected to MySql in the terminal window._
 
 <pre><code>
 cd client  
@@ -66,9 +66,9 @@ npm install    # install packages for client
 npm run start  # start client operation
 </code></pre>
 
-커뮤니티 측에서 정상적으로 운영 중이면 브라우저 http://localhost:3000에서 7ZO의 메인 페이지를 볼 수 있습니다.
+**커뮤니티 측에서 정상적으로 운영 중이면 브라우저 http://localhost:3000에서 7ZO의 메인 페이지를 볼 수 있습니다.**
 
-If the community side is operating normally, you can see the main page of 7ZO on the browser http://localhost:3000
+_If the community side is operating normally, you can see the main page of 7ZO on the browser http://localhost:3000_
 
 
 
