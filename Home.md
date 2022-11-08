@@ -33,7 +33,10 @@ BE - MySql (squelize),
 
 SC - Solidiy, Web3.js, Truffle, OpenZepplin
 
- ### :keyboard: 
+ ### :keyboard: Flow Chart
+
+![스크린샷 2022-11-08 17-09-14](https://user-images.githubusercontent.com/108708252/200509544-82bcc2cb-7763-4690-bffc-4ca8b4d06d03.png)
+![스크린샷 2022-11-08 17-08-57](https://user-images.githubusercontent.com/108708252/200509549-a5c1e950-d566-43f8-b597-a52b26db2df5.png)
 
 
 
