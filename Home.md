@@ -47,11 +47,26 @@ json 파일 .env.example 파일을 따라 서버 배포를 위한 액세스 키�
 
 To run the program, use the npm install command to automatically install the packages required for the operation. Information about packages can be found in package.json file. Write access keys for server deployment along the .env.example file and save it as .env
 
-<pre><code>{
+<pre><code>
 cd server
 npm install  # install packages for server
 vi .env      # follow the form of .env.example
 npm run start   # start server operation
-}</code></pre>
+</code></pre>
+
+서버가 정상적으로 작동하는 경우 터미널 창에서 서버가 MySql에 연결되었다는 메시지를 볼 수 있습니다.
+
+If the server is operating normally, you can see the message that the server are connected to MySql in the terminal window.
+
+<pre><code>
+cd client  
+npm install    # install packages for client
+npm run start  # start client operation
+</code></pre>
+
+커뮤니티 측에서 정상적으로 운영 중이면 브라우저 http://localhost:3000에서 7ZO의 메인 페이지를 볼 수 있습니다.
+
+If the community side is operating normally, you can see the main page of 7ZO on the browser http://localhost:3000
+
 
 
