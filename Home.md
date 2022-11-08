@@ -70,5 +70,6 @@ npm run start  # start client operation
 
 _If the community side is operating normally, you can see the main page of 7ZO on the browser http://localhost:3000_
 
-
+## :five: 실행화면, Execution screen
+### :desktop: Home
 
